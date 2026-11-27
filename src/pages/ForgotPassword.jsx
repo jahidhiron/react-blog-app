@@ -128,7 +128,7 @@ const ForgotPassword = () => {
         ) : (
           <>
             <div className="form-group">
-              <label>code</label>
+              <label>Code</label>
               <input
                 className="form-control"
                 type="text"

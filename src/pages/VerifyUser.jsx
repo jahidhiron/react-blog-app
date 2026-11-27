@@ -13,9 +13,7 @@ const VerifyUser = () => {
   const navigate = useNavigate();
   const auth = useAuth();
 
-  const handleSendVerificationCode = async (e) => {
-    e.preventDefault();
-
+  const handleSendVerificationCode = async () => {
     try {
       setLoading(true);
       // api request
